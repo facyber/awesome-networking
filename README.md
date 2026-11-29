@@ -125,6 +125,7 @@ by James Forshaw.
 * [Link Budget Calculator](https://github.com/galenthas/link-budget-calculator) - A free Windows GUI for RF and satellite link budget analysis with FSPL, ITU-R atmospheric models, sweep plots, and PDF reports.
 * [idle-less](https://github.com/tvup/idle-less) - A Docker-based nginx reverse proxy that wakes sleeping servers via Wake-on-LAN (WoL), enabling energy-efficient homelab setups by letting machines power down when idle.
 * [Packet Test Bundle](https://github.com/galenthas/packet-test-bundle) - A native Windows GUI bundling iperf2, iperf3, tshark, and ping for network bandwidth and latency testing with live charts.
+* [PathProbe](https://getpathprobe.com/) - A command-line network test tool for Linux, Windows, and Raspberry Pi that simulates DHCP clients on tagged VLANs, runs path tests, captures pcapng, and can turn a Pi into an inline tap for live Wireshark capture.
 
 ## Certifications
 
