@@ -112,6 +112,7 @@ by James Forshaw.
 * [WinSCP](https://winscp.net/eng/index.php) - A popular SFTP client and FTP client for Windows.
 * [SecureCRT](https://www.vandyke.com/products/securecrt/) - A commercial SSH and Telnet client and terminal emulator by VanDyke Software.
 * [WinBox](https://mikrotik.com/download) - Official MikroTik GUI software for administration of MikroTik RouterOS.
+* [MyXterm](https://myxterm.org/) - An open source SSH, Telnet and serial client for Windows, macOS and Linux with SFTP, tunnels and built-in RDP and VNC tabs.
 
 ### DDoS Detection and Mitigation
 
