@@ -48,6 +48,7 @@ An awesome collection of courses, books, tutorials, software, and other resource
 * [Wireshark Tutorial for Beginners](https://www.youtube.com/watch?v=flDzURAm8wQ&list=PL6gx4Cwl9DGBI2ZFuyZOl5Q7sptR7PwYN) - TheNewBoston Wireshark Tutorial for Beginners.
 * [MikroTik WinBox Manual](https://wiki.mikrotik.com/wiki/Manual:Winbox) - The official manual for MikroTik's WinBox software.
 * [Networking from Scratch](https://github.com/TanayK07/networking-from-scratch) - 289 hands-on lessons in C and Python covering the full network stack from raw bytes to eBPF.
+* [CCNA Packet Tracer Labs](https://github.com/netpilot-labs/ccna-packet-tracer-labs) - Free Cisco Packet Tracer labs for CCNA 200-301 v2.0 and v1.1. Each lab has a start file, the solution and a broken version to troubleshoot.
 
 ## Books
 
