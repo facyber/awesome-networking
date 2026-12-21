@@ -77,6 +77,8 @@ by James Forshaw.
 * [IPv6 / IPv4 Connectivity Test](https://test-ipv6.run/) - A browser-based tool to test IPv4/IPv6 connectivity, measure protocol latency, check dual-stack readiness, and score your network's IPv6 deployment.
 * [NetworkWhois](https://networkwhois.com/) - Free online network diagnostic tools (IP WHOIS, DNS records lookup, DNS propagation, reverse DNS, blacklist checks, SSL checker, website status, and more).
 * [CrushCert Subnet Calculator](https://crushcert.com/subnet-calculator/) - A free browser-based IPv4/CIDR calculator showing network and broadcast addresses, usable host range, wildcard mask, and binary breakdown.
+* [CrushCert Subnetting Practice](https://crushcert.com/subnetting-practice/) - Free subnetting drills in the browser: find the network, broadcast, host range and mask, with worked steps for each answer and a timed sprint mode. No sign-up.
+* [CrushCert Port Numbers Quiz](https://crushcert.com/port-numbers-quiz/) - Free quiz on common TCP/UDP port numbers (CCNA, Network+ and Security+ sets), multiple choice or typed answers, with a full port table. No sign-up.
 
 ### Packet capture and analysis
 
