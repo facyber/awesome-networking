@@ -112,6 +112,7 @@ by James Forshaw.
 * [WinSCP](https://winscp.net/eng/index.php) - A popular SFTP client and FTP client for Windows.
 * [SecureCRT](https://www.vandyke.com/products/securecrt/) - A commercial SSH and Telnet client and terminal emulator by VanDyke Software.
 * [WinBox](https://mikrotik.com/download) - Official MikroTik GUI software for administration of MikroTik RouterOS.
+* [Terminal NetDeck](https://iljonis.github.io/Terminal-NetDeck/en/) - An open source SSH, Telnet and serial client for macOS and Windows, made for network engineers. It highlights Cisco, Juniper, Huawei and Nokia output.
 
 ### DDoS Detection and Mitigation
 
