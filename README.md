@@ -48,6 +48,7 @@ An awesome collection of courses, books, tutorials, software, and other resource
 * [Wireshark Tutorial for Beginners](https://www.youtube.com/watch?v=flDzURAm8wQ&list=PL6gx4Cwl9DGBI2ZFuyZOl5Q7sptR7PwYN) - TheNewBoston Wireshark Tutorial for Beginners.
 * [MikroTik WinBox Manual](https://wiki.mikrotik.com/wiki/Manual:Winbox) - The official manual for MikroTik's WinBox software.
 * [Networking from Scratch](https://github.com/TanayK07/networking-from-scratch) - 289 hands-on lessons in C and Python covering the full network stack from raw bytes to eBPF.
+* [Troubleshooting missing routes on an established BGP session](https://netsentio.com/bgp-established-routes-missing) - A FortiGate and Palo Alto lab that follows a prefix through import policy, next-hop resolution and installation in the routing table.
 
 ## Books
 
