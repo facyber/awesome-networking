@@ -64,6 +64,8 @@ by James Forshaw.
 * [Acing the CCNA Exam](https://www.manning.com/books/acing-the-ccna-exam) - A comprehensive, detailed guide to passing the Cisco Certified Network Associate (CCNA) exam by Jeremy McDowell.
 
 ## Software and Tools
+* [IPMapper](https://github.com/anxkhn/IPMapper) - Fast offline IPv4/IPv6-to-country lookup in Python (and [Rust](https://github.com/anxkhn/ipmapper-rs)) using public RIR delegated files, with an interactive global RIR map and edge lookup API.
+
 
 ### Online tools
 
