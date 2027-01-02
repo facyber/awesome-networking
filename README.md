@@ -112,6 +112,7 @@ by James Forshaw.
 * [WinSCP](https://winscp.net/eng/index.php) - A popular SFTP client and FTP client for Windows.
 * [SecureCRT](https://www.vandyke.com/products/securecrt/) - A commercial SSH and Telnet client and terminal emulator by VanDyke Software.
 * [WinBox](https://mikrotik.com/download) - Official MikroTik GUI software for administration of MikroTik RouterOS.
+* [FineDot](https://finedot.app/) - Native Apple Silicon Mac-to-Mac remote desktop over LAN or Tailscale with direct end-to-end encryption, 4:2:2 10-bit text clarity, and up to 120 Hz scrolling.
 
 ### DDoS Detection and Mitigation
 
